@@ -1,0 +1,106 @@
+# Terraform working directories
+**/.terraform/*
+
+# Terraform state and state backups
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+.terraform.tfstate.lock.info
+
+# Terraform variable values
+*.tfvars
+*.tfvars.json
+
+# Safe configuration examples
+!*.tfvars.example
+!*.tfvars.json.example
+
+# Saved Terraform execution plans
+*.tfplan
+*.tfplan.*
+*.plan
+tfplan
+tfplan.*
+plan.out
+plans/
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Local Terraform overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# Terraform local workspace metadata
+.terraform.d/
+
+# Local backend configuration
+*.tfbackend
+backend.hcl
+backend.local.hcl
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# AWS credentials and local configuration
+.aws/
+credentials
+aws-credentials
+aws-credentials.*
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_ecdsa
+*.ppk
+
+# Local secrets
+secrets/
+*.secret
+*.secrets
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local build and test artifacts
+artifacts/
+test-results/
+coverage/
+
+# Editors
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Keep Terraform dependency lock files under version control
+!.terraform.lock.hcl
